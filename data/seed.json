@@ -1,0 +1,117 @@
+{
+  "customers": [
+    {
+      "id": "cust_seed1",
+      "name": "Maria Gonzalez",
+      "email": "maria.gonzalez@example.com",
+      "phone": "(480) 555-0142",
+      "address": "1487 Desert Willow Dr, Scottsdale, AZ",
+      "notes": "Prefers morning service. Dog in backyard — call ahead.",
+      "createdAt": "2026-01-12T15:00:00.000Z"
+    },
+    {
+      "id": "cust_seed2",
+      "name": "Tom Becker",
+      "email": "tbecker@example.com",
+      "phone": "(602) 555-0177",
+      "address": "905 Camelback Rd, Phoenix, AZ",
+      "notes": "Both pool and front turf. Gate code on file.",
+      "createdAt": "2026-02-03T17:30:00.000Z"
+    },
+    {
+      "id": "cust_seed3",
+      "name": "Sunridge HOA",
+      "email": "manager@sunridgehoa.example.com",
+      "phone": "(480) 555-0190",
+      "address": "Sunridge Community Center, Mesa, AZ",
+      "notes": "Commercial account. Invoices net-30.",
+      "createdAt": "2026-03-20T19:00:00.000Z"
+    }
+  ],
+  "properties": [
+    {
+      "id": "prop_seed1",
+      "customerId": "cust_seed1",
+      "address": "1487 Desert Willow Dr, Scottsdale, AZ",
+      "serviceType": "pool",
+      "size": "15,000 gal",
+      "gateCode": "",
+      "notes": "Salt water system.",
+      "createdAt": "2026-01-12T15:05:00.000Z"
+    },
+    {
+      "id": "prop_seed2",
+      "customerId": "cust_seed2",
+      "address": "905 Camelback Rd, Phoenix, AZ",
+      "serviceType": "both",
+      "size": "20,000 gal pool / 2,500 sqft turf",
+      "gateCode": "4417",
+      "notes": "",
+      "createdAt": "2026-02-03T17:35:00.000Z"
+    },
+    {
+      "id": "prop_seed3",
+      "customerId": "cust_seed3",
+      "address": "Sunridge Community Pool, Mesa, AZ",
+      "serviceType": "pool",
+      "size": "60,000 gal commercial",
+      "gateCode": "1122",
+      "notes": "Requires chlorine log per visit.",
+      "createdAt": "2026-03-20T19:05:00.000Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job_seed1",
+      "propertyId": "prop_seed1",
+      "customerId": "cust_seed1",
+      "scheduledDate": "2026-07-02T15:00:00.000Z",
+      "serviceType": "pool",
+      "status": "scheduled",
+      "assignedTech": "Carlos",
+      "recurrence": "weekly",
+      "price": 95,
+      "notes": "Weekly chem + skim.",
+      "createdAt": "2026-06-25T18:00:00.000Z"
+    },
+    {
+      "id": "job_seed2",
+      "propertyId": "prop_seed2",
+      "customerId": "cust_seed2",
+      "scheduledDate": "2026-07-03T16:00:00.000Z",
+      "serviceType": "both",
+      "status": "scheduled",
+      "assignedTech": "Dana",
+      "recurrence": "biweekly",
+      "price": 160,
+      "notes": "Pool service + turf mow & edge.",
+      "createdAt": "2026-06-25T18:05:00.000Z"
+    },
+    {
+      "id": "job_seed3",
+      "propertyId": "prop_seed3",
+      "customerId": "cust_seed3",
+      "scheduledDate": "2026-06-26T14:00:00.000Z",
+      "serviceType": "pool",
+      "status": "completed",
+      "assignedTech": "Carlos",
+      "recurrence": "weekly",
+      "price": 240,
+      "notes": "Commercial weekly. Chlorine log filed.",
+      "createdAt": "2026-06-20T18:00:00.000Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "invo_seed1",
+      "customerId": "cust_seed3",
+      "jobIds": ["job_seed3"],
+      "amount": 240,
+      "status": "sent",
+      "issuedDate": "2026-06-26",
+      "dueDate": "2026-07-26",
+      "notes": "Net-30.",
+      "createdAt": "2026-06-26T20:00:00.000Z"
+    }
+  ]
+}
